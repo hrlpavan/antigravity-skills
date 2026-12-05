@@ -7,6 +7,7 @@ Sub-niche of `antigravity-skills` focused on **Apple GarageBand** audio engineer
 | Skill | Command | Description |
 | :--- | :--- | :--- |
 | `garageband-audio-engineering` | `/garageband-audio-engineering` | Core GarageBand macOS audio engineering workflow: session setup, gain staging, EQ, compression, time-based FX, automation, bounce/export specs, and backend/file architecture reference. |
+| `garageband-backend-engineer` | `/garageband-backend-engineer` | Architect and automate Apple GarageBand timelines and backend audio pipelines using Python, Type 1 Standard MIDI (SMF1), XML Plists, AppleScript injection, and Core Audio asset orchestration. |
 
 ## References
 

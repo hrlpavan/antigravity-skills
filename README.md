@@ -14,6 +14,7 @@ Personal collection of reusable [Antigravity](https://antigravity.google/) skill
 ### Apple GarageBand ([`apple-garageband/`](./apple-garageband/README.md))
 Audio engineering, mixing, and mastering skills for Apple GarageBand:
 - `garageband-audio-engineering` (`/garageband-audio-engineering`) — Session setup, gain staging, EQ, compression, sends, automation, and bounce/export workflow.
+- `garageband-backend-engineer` (`/garageband-backend-engineer`) — Automate GarageBand timelines and backend audio pipelines via Python, SMF1 multitrack MIDI, XML Plists, and Core Audio assets.
 
 ## Install Locally
 
