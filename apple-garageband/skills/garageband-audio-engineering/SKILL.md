@@ -51,3 +51,6 @@ In **Smart Controls (`B`) → Plug-ins**, order processing cleanly:
 - **Share → Export Song to Disk...**:
   - Choose **`WAV` or `AIFF` (Uncompressed 24-bit)** for video editing or external mastering; **`AAC / MP3 (256–320 kbps)`** for direct web/social sharing.
   - Uncheck *Normalize* if you already set your Master Limiter ceiling, so GarageBand preserves your exact dynamics and headroom.
+
+## 6. Backend & File Architecture Reference
+When inspecting `.band` project bundles (`ProjectData`, `Media/`, `Output/`, `Alternatives/`, `.plist`), audio containers (`.wav`, `.aif`, `.caf`, `.mp3`, `.m4a`, `.mid`), or macOS Audio Unit (`.component`) plugins, read [references/garageband-backend-architecture.md](./references/garageband-backend-architecture.md).
