@@ -9,6 +9,12 @@ Personal collection of reusable [Antigravity](https://antigravity.google/) skill
 | `davinci-flow-fx` | `/davinci-flow-fx` | DaVinci Resolve 20 Flow-style timeline setup, Optical Flow speed ramps, 5 transitions, and 4 Fusion effects (from `sauc3_75`'s tutorial). |
 | `hrl-rapid-4x3` | `/hrl-rapid-4x3` | "12-hour edit" style multi-layer 4:3 (`1440x1080`, `60fps`) velocity & VFX edits with rapid cuts, procedural/B-roll layers (`V1–V5`), vibe-matched SFX & 4-point look-ahead ducking (`A1–A4`), and DaVinci Resolve FCP7 XML export. |
 
+## Sub-Niches
+
+### Apple GarageBand ([`apple-garageband/`](./apple-garageband/README.md))
+Audio engineering, mixing, and mastering skills for Apple GarageBand:
+- `garageband-audio-engineering` (`/garageband-audio-engineering`) — Session setup, gain staging, EQ, compression, sends, automation, and bounce/export workflow.
+
 ## Install Locally
 
 Symlink all skills in `skills/` into `~/.gemini/config/skills/` so they are available globally:
