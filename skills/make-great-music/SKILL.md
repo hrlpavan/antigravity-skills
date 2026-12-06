@@ -19,6 +19,7 @@ Combines every music and audio `/` skill in `antigravity-skills` into one end-to
 | :--- | :--- |
 | **`/music-emotion-psychology`** | Emotional target, 8-bar Key Moment, gradual layered Runway, 1:2 breath phrasing, and recontextualized motif theory. |
 | **`/mitraz-beat-producer`** | MITRAZ-style Indian Indie-Pop / Afro-R&B / Lo-Fi Soul instrumental architecture (92–100 BPM, 7th/9th Rhodes, synth-brass hook, Afro perc, sub-bass). |
+| **`/anyma-remix`** | Anyma / Afterlife-style Melodic Techno remix (124–126 BPM, tuned kick, sidechained Reese/sub bass, 7-voice saw pluck lead). |
 | **`/garageband-backend-engineer`** | Programmatic Type 1 SMF1 multitrack MIDI (`mido`, 480 PPQ, `set_tempo`), 24-bit WAV/CAF stems, and `osascript` injection into Apple GarageBand. |
 | **`/garageband-audio-engineering`** | GarageBand Smart Controls mix chain (Gate → Subtractive EQ → Compressor → Tonal EQ), Reverb/Echo sends, Automation (`A`), and `-1.0 dBFS` Master Limiter export. |
 | **`/vocal-singer-trainer`** | Train/register new Male or Female human singer skills via local `voice-clone-agent` (`F5-TTS`). |
