@@ -16,6 +16,10 @@ Audio engineering, mixing, and mastering skills for Apple GarageBand:
 - `garageband-audio-engineering` (`/garageband-audio-engineering`) — Session setup, gain staging, EQ, compression, sends, automation, and bounce/export workflow.
 - `garageband-backend-engineer` (`/garageband-backend-engineer`) — Automate GarageBand timelines and backend audio pipelines via Python, SMF1 multitrack MIDI, XML Plists, and Core Audio assets.
 
+### Music, Love & Psychology ([`music-love-and-psychology/`](./music-love-and-psychology/README.md))
+Emotional songwriting, neuroscience of love/attachment, and psychological arrangement blueprints (designed to pair with `apple-garageband`):
+- `music-emotion-psychology` (`/music-emotion-psychology`) — Translate emotion, love, desire, breath physiology, and narrative contrast into BPM, harmony, motifs, and GarageBand-ready MIDI/mix blueprints.
+
 ## Install Locally
 
 Symlink all skills in `skills/` into `~/.gemini/config/skills/` so they are available globally:
