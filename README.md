@@ -8,6 +8,7 @@ Personal collection of reusable [Antigravity](https://antigravity.google/) skill
 | :--- | :--- | :--- |
 | `davinci-flow-fx` | `/davinci-flow-fx` | DaVinci Resolve 20 Flow-style timeline setup, Optical Flow speed ramps, 5 transitions, and 4 Fusion effects (from `sauc3_75`'s tutorial). |
 | `hrl-rapid-4x3` | `/hrl-rapid-4x3` | "12-hour edit" style multi-layer 4:3 (`1440x1080`, `60fps`) velocity & VFX edits with rapid cuts, procedural/B-roll layers (`V1–V5`), vibe-matched SFX & 4-point look-ahead ducking (`A1–A4`), and DaVinci Resolve FCP7 XML export. |
+| `make-great-music` | `/make-great-music` | Master orchestrator combining `/music-emotion-psychology` + `/mitraz-beat-producer` + `/garageband-backend-engineer` + `/garageband-audio-engineering` (plus optional `/davinci-flow-fx` or `/hrl-rapid-4x3` video handoff). |
 
 ## Sub-Niches
 
@@ -19,6 +20,10 @@ Audio engineering, mixing, and mastering skills for Apple GarageBand:
 ### Music, Love & Psychology ([`music-love-and-psychology/`](./music-love-and-psychology/README.md))
 Emotional songwriting, neuroscience of love/attachment, and psychological arrangement blueprints (designed to pair with `apple-garageband`):
 - `music-emotion-psychology` (`/music-emotion-psychology`) — Translate emotion, love, desire, breath physiology, and narrative contrast into BPM, harmony, motifs, and GarageBand-ready MIDI/mix blueprints.
+
+### MITRAZ Indie Sound ([`mitraz-indie-sound/`](./mitraz-indie-sound/README.md))
+Indian Indie-Pop / Afro-R&B / Lo-Fi Soul production modeled on MITRAZ (*Nadiyon Sa*, *Akhiyaan*, *Gulaab*):
+- `mitraz-beat-producer` (`/mitraz-beat-producer`) — Generate MITRAZ-style 92–100 BPM Afro-R&B grooves, 7th/9th Rhodes chords, synth-brass hooks, deep sub-bass, and GarageBand-ready Type 1 SMF1 MIDI.
 
 ## Install Locally
 
