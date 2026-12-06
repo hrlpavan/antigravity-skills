@@ -9,3 +9,7 @@ Organized by **gender** (`female/` and `male/`), where each trained singer has t
 - **`/vocal-singer-trainer`** ([SKILL.md](./skills/vocal-singer-trainer/SKILL.md)) — Register and train a new male or female singer from a 5–15s clean vocal reference `.wav` + transcript, creating a new `/singer-<name>` skill.
 - **`female/`** ([README.md](./female/README.md)) — Female singer skills (e.g. `/singer-lisa`).
 - **`male/`** ([README.md](./male/README.md)) — Male singer skills (e.g. `/singer-mitraz`).
+
+## References
+
+- [Singing Voice Fundamentals & AI Model Training Guide](./skills/vocal-singer-trainer/references/ai-singing-model-training-guide.md) — Breath support, vocal registers (*chest/mix/head*), formants, `4.5–6.5 Hz` vibrato, dry dataset curation, RVC (`Crepe`/`RMVPE`), and DiffSinger SVS.
