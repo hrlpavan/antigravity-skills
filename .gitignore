@@ -5,3 +5,4 @@
 assets/*.wav
 .venv/
 __MACOSX/
+.DS_Store
