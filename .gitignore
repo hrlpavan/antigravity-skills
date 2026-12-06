@@ -1,0 +1,7 @@
+
+*.pth
+*.index
+*.zip
+assets/*.wav
+.venv/
+__MACOSX/
