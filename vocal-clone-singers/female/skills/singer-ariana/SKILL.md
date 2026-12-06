@@ -21,7 +21,7 @@ Clean `14s` dry acapella reference clip and transcript in `./references/`:
 
 ## 2. Synthesize Vocal Stem
 ```bash
-/Users/pavankumars/.gemini/antigravity/scratch/voice-clone-agent/.venv/bin/python \
+$HOME/.gemini/antigravity/scratch/voice-clone-agent/.venv/bin/python \
   ../../../skills/vocal-singer-trainer/scripts/render_singer_vocal.py \
   --ref "$(pwd)/references/ref.wav" \
   --ref-text "$(cat references/ref_text.txt)" \

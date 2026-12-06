@@ -10,10 +10,10 @@ description: >-
 
 # Vocal Singer Trainer
 
-Registers and trains named **Male** and **Female** singer skills backed by your local **`voice-clone-agent`** engine (`/Users/pavankumars/.gemini/antigravity/scratch/voice-clone-agent/`).
+Registers and trains named **Male** and **Female** singer skills backed by your local **`voice-clone-agent`** engine (`$HOME/.gemini/antigravity/scratch/voice-clone-agent/`).
 
 ## 1. Local Engine Prerequisite
-Ensure `voice-clone-agent` is installed (`./setup_mac.sh` inside `/Users/pavankumars/.gemini/antigravity/scratch/voice-clone-agent/` if `.venv` is not yet created).
+Ensure `voice-clone-agent` is installed (`./setup_mac.sh` inside `$HOME/.gemini/antigravity/scratch/voice-clone-agent/` if `.venv` is not yet created).
 
 ## 2. How to Train an AI Model to Sing
 For full vocal pedagogy, register mechanics, vibrato physics, and RVC/DiffSinger training workflows, read [references/ai-singing-model-training-guide.md](./references/ai-singing-model-training-guide.md) and the 22-artist RVC v2 manual [references/complete-ai-singer-training-guide.md](./references/complete-ai-singer-training-guide.md).

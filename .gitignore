@@ -4,5 +4,7 @@
 *.zip
 assets/*.wav
 .venv/
+__pycache__/
+*.pyc
 __MACOSX/
 .DS_Store

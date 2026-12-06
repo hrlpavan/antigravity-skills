@@ -10,7 +10,7 @@ category: vocal-clone-singers
 Local-first AI voice studio for realistic human speech, zero-shot voice cloning, expressive delivery, and GarageBand/agent voice integration.
 
 - **GitHub Fork:** `https://github.com/hrlpavan/voicebox` (upstream: `jamiepine/voicebox`)
-- **Local Repository:** `/Users/pavankumars/.gemini/antigravity/scratch/voicebox`
+- **Local Repository:** `$HOME/.gemini/antigravity/scratch/voicebox`
 - **Local Server & MCP:** `http://127.0.0.1:17493` (API docs at `/docs`, Streamable HTTP MCP at `/mcp`)
 
 ## Engines for Realistic Human Voice
@@ -28,12 +28,12 @@ Local-first AI voice studio for realistic human speech, zero-shot voice cloning,
 
 ## Setup & Local Server (Apple Silicon MLX / Metal)
 ```bash
-cd /Users/pavankumars/.gemini/antigravity/scratch/voicebox
+cd $HOME/.gemini/antigravity/scratch/voicebox
 just setup-python   # Creates backend/venv (Python 3.12) with MLX/Metal deps
 ```
 Or start the backend server directly on port `17493` (or open `Voicebox.app` if installed):
 ```bash
-cd /Users/pavankumars/.gemini/antigravity/scratch/voicebox/backend
+cd $HOME/.gemini/antigravity/scratch/voicebox/backend
 ./venv/bin/python main.py
 ```
 

@@ -10,7 +10,7 @@ import os
 import subprocess
 import sys
 
-VOICE_CLONE_DIR = "/Users/pavankumars/.gemini/antigravity/scratch/voice-clone-agent"
+VOICE_CLONE_DIR = os.path.expanduser("~/.gemini/antigravity/scratch/voice-clone-agent")
 
 
 def main():

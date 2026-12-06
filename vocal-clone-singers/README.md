@@ -1,6 +1,6 @@
 # Vocal Clone Singers
 
-Sub-niche of `antigravity-skills` powered by your local **`voice-clone-agent`** engine (`/Users/pavankumars/.gemini/antigravity/scratch/voice-clone-agent/` — F5-TTS Flow-Matching Diffusion + Kokoro-82M + FFmpeg mastering).
+Sub-niche of `antigravity-skills` powered by your local **`voice-clone-agent`** engine (`$HOME/.gemini/antigravity/scratch/voice-clone-agent/` — F5-TTS Flow-Matching Diffusion + Kokoro-82M + FFmpeg mastering).
 
 Organized by **gender** (`female/` and `male/`), where each trained singer has their own `/singer-<name>` skill so you can name any singer when creating a song and synthesize a GarageBand-ready `24-bit / 44.1 kHz` vocal stem.
 
