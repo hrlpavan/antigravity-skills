@@ -25,6 +25,7 @@ cd antigravity-skills
 | Skill | Command | Description |
 | :--- | :--- | :--- |
 | `make-great-music` | `/make-great-music` | Master orchestrator combining `/music-emotion-psychology` + `/mitraz-beat-producer` + `/garageband-backend-engineer` + `/garageband-audio-engineering` (plus optional video handoff). |
+| `audio-switching-engineering` | `/audio-switching-engineering` | Cleanly switch from one audio to another (`-6 dBFS` headroom, `-1 dBFS` peak ceiling, `-14 LUFS`, mono dialogue vs stereo music, track-level NR, and `ffmpeg` crossfade script). |
 | `voicebox` | `/voicebox` | Local human voice cloning, expressive speech synthesis, and voice design via `voicebox` (Qwen3-TTS, Chatterbox Turbo, Kokoro, LuxTTS on Apple Silicon MLX/Metal). |
 
 ### Video Editing & DaVinci Resolve
