@@ -70,6 +70,10 @@ Male & Female human singer voice clone skills powered by local `voice-clone-agen
 - **Female** ([`female/`](./vocal-clone-singers/female/README.md)): `singer-ariana` (`/singer-ariana`), `singer-jennie` (`/singer-jennie`), `singer-lisa` (`/singer-lisa`)
 - **Male** ([`male/`](./vocal-clone-singers/male/README.md)): `singer-mitraz` (`/singer-mitraz`)
 
+### Anyma Melodic Techno ([`anyma-melodic-techno/`](./anyma-melodic-techno/README.md))
+Afterlife / Melodic Techno remix engine modeled on Anyma (*Genesys*, *Consciousness*, *Eternity*, *Say Yes To Heaven*):
+- `anyma-remix` (`/anyma-remix`) — 124–126 BPM melodic techno remix with sidechained Reese/sub bass, 7-voice saw pluck lead, and Afterlife drop structure.
+
 ---
 
 ## Singing & MIDI Utility Scripts (`scripts/`)
