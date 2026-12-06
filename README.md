@@ -75,6 +75,10 @@ Male & Female human singer voice clone skills powered by local `voice-clone-agen
 Afterlife / Melodic Techno remix engine modeled on Anyma (*Genesys*, *Consciousness*, *Eternity*, *Say Yes To Heaven*):
 - `anyma-remix` (`/anyma-remix`) — 124–126 BPM melodic techno remix with sidechained Reese/sub bass, 7-voice saw pluck lead, and Afterlife drop structure.
 
+### Marshmello Future Bass ([`marshmello-future-bass/`](./marshmello-future-bass/README.md))
+Uplifting Future Bass / Melodic Trap-Pop modeled on Marshmello (*Alone* `ALZHF5UqnU4`, *Happier*, *Friends*):
+- `marshmello-beat-producer` (`/marshmello-beat-producer`) — 142 BPM half-time Future Bass MIDI builder with bright bell plucks, `CC11`-wobbled supersaws, pitched vocal chops, 808 sub, and trap hi-hat rolls.
+
 ---
 
 ## Singing & MIDI Utility Scripts (`scripts/`)
