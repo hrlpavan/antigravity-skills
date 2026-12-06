@@ -25,6 +25,12 @@ Emotional songwriting, neuroscience of love/attachment, and psychological arrang
 Indian Indie-Pop / Afro-R&B / Lo-Fi Soul production modeled on MITRAZ (*Nadiyon Sa*, *Akhiyaan*, *Gulaab*):
 - `mitraz-beat-producer` (`/mitraz-beat-producer`) — Generate MITRAZ-style 92–100 BPM Afro-R&B grooves, 7th/9th Rhodes chords, synth-brass hooks, deep sub-bass, and GarageBand-ready Type 1 SMF1 MIDI.
 
+### Vocal Clone Singers ([`vocal-clone-singers/`](./vocal-clone-singers/README.md))
+Male & Female human singer voice clone skills powered by local `voice-clone-agent` (`F5-TTS`):
+- `vocal-singer-trainer` (`/vocal-singer-trainer`) — Train/register any new male or female singer from a 5–15s acapella `.wav` + transcript.
+- **Female** ([`female/`](./vocal-clone-singers/female/README.md)): `singer-lisa` (`/singer-lisa`)
+- **Male** ([`male/`](./vocal-clone-singers/male/README.md)): `singer-mitraz` (`/singer-mitraz`)
+
 ## Install Locally
 
 Symlink all skills in `skills/` into `~/.gemini/config/skills/` so they are available globally:

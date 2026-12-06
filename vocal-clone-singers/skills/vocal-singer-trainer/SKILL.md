@@ -1,0 +1,41 @@
+---
+name: vocal-singer-trainer
+description: >-
+  Train and register new male or female human singer voice skills using the
+  local voice-clone-agent engine (F5-TTS Flow-Matching Diffusion + Kokoro-82M)
+  so any named singer (e.g. Lisa, Mitraz) can be invoked via /singer-<name> to
+  synthesize 24-bit / 44.1 kHz vocal stems for Apple GarageBand. Use whenever
+  the user invokes /vocal-singer-trainer or asks to train/add a singer voice.
+---
+
+# Vocal Singer Trainer
+
+Registers and trains named **Male** and **Female** singer skills backed by your local **`voice-clone-agent`** engine (`/Users/pavankumars/.gemini/antigravity/scratch/voice-clone-agent/`).
+
+## 1. Local Engine Prerequisite
+Ensure `voice-clone-agent` is installed (`./setup_mac.sh` inside `/Users/pavankumars/.gemini/antigravity/scratch/voice-clone-agent/` if `.venv` is not yet created).
+
+## 2. How to Train / Add a New Singer
+1. **Pick Gender & Name**: `female` or `male`, e.g. `lisa` → `vocal-clone-singers/female/skills/singer-lisa/`.
+2. **Prepare Clean Reference Audio (`5–15s` dry acapella/vocal)**:
+   - Trim and normalize to mono `24 kHz / 44.1 kHz` WAV without background music:
+     ```bash
+     ffmpeg -y -i raw_vocal.wav -ss 00:00:05 -t 12 -af "highpass=f=80" -ar 24000 -ac 1 references/ref.wav
+     ```
+   - Save the exact spoken/sung words of that clip in `references/ref_text.txt`.
+3. **Create `SKILL.md`**:
+   - Set `name: singer-<name>` and document their **Vocal DNA** (gender, range, timbre, breathiness, EQ/compression chain for GarageBand) + command to run [scripts/render_singer_vocal.py](./scripts/render_singer_vocal.py).
+4. **Update Indexes & Link**:
+   - Add the singer to `vocal-clone-singers/<gender>/README.md`.
+   - Run `./install.sh` from the repo root so `/singer-<name>` is available globally.
+
+## 3. Synthesize a Singer Vocal Stem for GarageBand
+```bash
+python3 scripts/render_singer_vocal.py \
+  --ref <singer_dir>/references/ref.wav \
+  --ref-text "$(cat <singer_dir>/references/ref_text.txt)" \
+  --lyrics-file lyrics.txt \
+  --speed 1.0 \
+  --out singer_lead_24bit.wav
+```
+Import `singer_lead_24bit.wav` onto a vocal track in Apple GarageBand and pair with `/garageband-audio-engineering`.

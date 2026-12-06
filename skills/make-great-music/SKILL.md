@@ -21,6 +21,8 @@ Combines every music and audio `/` skill in `antigravity-skills` into one end-to
 | **`/mitraz-beat-producer`** | MITRAZ-style Indian Indie-Pop / Afro-R&B / Lo-Fi Soul instrumental architecture (92–100 BPM, 7th/9th Rhodes, synth-brass hook, Afro perc, sub-bass). |
 | **`/garageband-backend-engineer`** | Programmatic Type 1 SMF1 multitrack MIDI (`mido`, 480 PPQ, `set_tempo`), 24-bit WAV/CAF stems, and `osascript` injection into Apple GarageBand. |
 | **`/garageband-audio-engineering`** | GarageBand Smart Controls mix chain (Gate → Subtractive EQ → Compressor → Tonal EQ), Reverb/Echo sends, Automation (`A`), and `-1.0 dBFS` Master Limiter export. |
+| **`/vocal-singer-trainer`** | Train/register new Male or Female human singer skills via local `voice-clone-agent` (`F5-TTS`). |
+| **`/singer-lisa`** / **`/singer-mitraz`** | Named Female/Male singer vocal clone skills that synthesize `24-bit / 44.1 kHz` vocal stems + exact GarageBand vocal chains. |
 | **`/davinci-flow-fx`** *(Video)* | Turn the finished song into a Flow-style DaVinci Resolve 20 edit (`1440x1080`, `24 fps`, Optical Flow ramps, Fusion FX). |
 | **`/hrl-rapid-4x3`** *(Video)* | Turn the finished song into a multi-layer `V1–V5` / `A1–A4` 60fps rapid-cut edit with 4-point look-ahead ducking. |
 
