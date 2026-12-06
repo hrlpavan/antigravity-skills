@@ -16,7 +16,7 @@ Registers and trains named **Male** and **Female** singer skills backed by your 
 Ensure `voice-clone-agent` is installed (`./setup_mac.sh` inside `/Users/pavankumars/.gemini/antigravity/scratch/voice-clone-agent/` if `.venv` is not yet created).
 
 ## 2. How to Train an AI Model to Sing
-For full vocal pedagogy, register mechanics, vibrato physics, and RVC/DiffSinger training workflows, read [references/ai-singing-model-training-guide.md](./references/ai-singing-model-training-guide.md).
+For full vocal pedagogy, register mechanics, vibrato physics, and RVC/DiffSinger training workflows, read [references/ai-singing-model-training-guide.md](./references/ai-singing-model-training-guide.md) and the 22-artist RVC v2 manual [references/complete-ai-singer-training-guide.md](./references/complete-ai-singer-training-guide.md).
 
 ### Singing Mechanics Checklist (Evaluate Every Singer Dataset)
 - **Breath Support ($P_{sub}$)**: Steady diaphragmatic support prevents pitch sagging and $F_0$/RMS drops.
