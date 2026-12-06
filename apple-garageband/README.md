@@ -11,6 +11,7 @@ Sub-niche of `antigravity-skills` focused on **Apple GarageBand** audio engineer
 
 ## References
 
+- [Apple GarageBand for Mac — Official User Guide Reference](./skills/garageband-audio-engineering/references/apple-garageband-mac-user-guide.md) — 17 core engineering chapters from Apple Support (Groove Track, Flex Time, Smart Controls, Audio Units, EQ, Master Track, Automation, Export, Audio/MIDI & Advanced settings, Shortcuts).
 - [GarageBand Backend Architecture](./skills/garageband-audio-engineering/references/garageband-backend-architecture.md) — `.band` bundle internals, `.plist` / `ProjectData` serialization, `.wav`/`.aif`/`.caf`/`.mid` containers, and Audio Unit (`.component`) architecture.
 
 ## Adding More GarageBand Skills
