@@ -57,6 +57,7 @@ Audio engineering, mixing, and programmatic timeline assembly for Apple GarageBa
 ### Music, Love & Psychology ([`music-love-and-psychology/`](./music-love-and-psychology/README.md))
 Emotional songwriting, neuroscience of love/attachment, and psychological arrangement blueprints:
 - `music-emotion-psychology` (`/music-emotion-psychology`) — Translate emotion, breath physiology, and narrative contrast into BPM, harmony, motifs, and GarageBand-ready MIDI/mix blueprints.
+- `songwriting-master` (`/songwriting-master`) — Publication-quality lyrics, prosody, sensory object writing, rhyme discipline, and section-by-section harmonic & melodic architecture.
 
 ### MITRAZ Indie Sound ([`mitraz-indie-sound/`](./mitraz-indie-sound/README.md))
 Indian Indie-Pop / Afro-R&B / Lo-Fi Soul production modeled on MITRAZ (*Nadiyon Sa*, *Akhiyaan*, *Gulaab*):
