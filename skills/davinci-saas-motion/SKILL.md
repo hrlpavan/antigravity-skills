@@ -7,7 +7,9 @@ description: Create silky-smooth SaaS product launch animations and ads in the F
 
 Build minimal, Apple-style SaaS product launch videos and ads in the **free version of DaVinci Resolve** using the **Edit Page** + **Fusion Page**, backed by **FCP7 XML** timelines, **Fusion Lua** (`.setting` / `.comp`) macros, and **Python** scaffolding.
 
-> **Reference Workflow:** Victor Grubbe — *How to Create SaaS Animations in DaVinci Resolve Step by Step* (`https://youtu.be/CgNrlJ3gQsM`).
+> **Reference Workflows:**
+> - Victor Grubbe — *How to Create SaaS Animations in DaVinci Resolve Step by Step* (`https://youtu.be/CgNrlJ3gQsM`)
+> - Hope DR — *Apple Style SaaS Animation BASICS for DaVinci Resolve* (`https://youtu.be/QZKotosPM1U`)
 
 ---
 
@@ -58,3 +60,15 @@ Fusion compositions and macros are plain **Lua tables** (`.setting` or `.comp`).
 3. **Build Fusion Scenes:** Convert each `V1` placeholder into a **Fusion Clip / Fusion Composition**, drop `RotatingGradientBG.setting` as the base, and animate `Text+` (`Follower`), UI cards (`Rectangle` + `DropShadow`), and 3D mockups (`ImagePlane3D` + `Camera3D` + `Renderer3D`).
 4. **Transitions & Polish:** Add Edit Page Adjustment Clips for seamless match-cuts/zooms, enable Fusion Motion Blur, and layer subtle whooshes/clicks on `A2`.
 5. **Deliver:** Render in **H.264 / H.265** (MP4, 60 fps, Best quality).
+
+
+---
+
+## 5. Apple-Style Light Mode & 2D Camera Rig (Hope DR)
+
+For clean, Apple-style SaaS scenes:
+1. **Apple White Background:** `Background` node set to `#F5F5F7` (`R: 0.961, G: 0.961, B: 0.969`).
+2. **Transparent Foreground Rig:** Create a `Background` with `Alpha = 0`, chain `Merge` nodes for each element (UI Screen → Text), then `Merge` that foreground over `#F5F5F7`.
+3. **4x Figma UI Exports:** Export UI cards/screens from Figma at **4x PNG** so 2D/3D camera zooms stay razor-sharp.
+4. **Crisp SF Pro Text:** Use **SF Pro**, crank `Text+` Size up to fill the frame for clean rasterization, then scale down with a `Transform` node.
+5. **Continuous 2D Camera Motion:** Add `Transform` nodes *after* the foreground `Merge` for camera moves—never leave a scene static. Pair an **In** move (`Ease Out` spline) with an **Out** move (`Ease In` spline) or `AnimCurves`.
