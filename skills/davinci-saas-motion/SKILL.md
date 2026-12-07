@@ -145,3 +145,5 @@ Mapped from the 181-video advanced motion design playlist (`PL607g1TS2lWmbo6l61E
 | **Slit-Scan & Kinetic Warp** (`c13_lUSzX2I`, `IvTXbHLtod4`, `9osi6TZlWZM`) | Time Displacement / Wave Warp | `GridWarp` / `CoordinateSpace` + `TimeSpeed` / `Trails` |
 | **Halftone, CRT, ASCII & Heatmap** (`xiG7NrXNML0`, `5bigWiWCDRw`, `UZOj77wja_g`) | Ball Action / Colorama / Mosaic | `MosaicBlur` / `ErodeDilate` (`Circle`) + `ScanLines` + `ColorCorrector` / gradient LUT |
 | **Outline Vegas Glow & Scribble** (`jmAcISprIec`, `kgtlZUpfB0w`) | Vegas / Scribble | `Filter` (`Sobel`) + `SoftGlow` or `Polygon` (`Write On` + `SoftGlow`) |
+
+- **Full LangEase Replication Spec (AE + Fusion):** See [langease-reference.md](references/langease-reference.md) for the complete 4K/60fps design tokens (`#0A0B0E`, `#3B82F6`, `#06B6D4`), Quartic Out `cubic-bezier(0.16, 1, 0.3, 1)` physics, 4-scene choreography, and Fusion `Merge3D` + `DepthBlur` + `SoftGlow` node graph.
