@@ -10,6 +10,7 @@ Build minimal, Apple-style SaaS product launch videos and ads in the **free vers
 > **Reference Workflows:**
 > - Victor Grubbe — *How to Create SaaS Animations in DaVinci Resolve Step by Step* (`https://youtu.be/CgNrlJ3gQsM`)
 > - Hope DR — *Apple Style SaaS Animation BASICS for DaVinci Resolve* (`https://youtu.be/QZKotosPM1U`)
+> - Adam Blue — *Create VIRAL Apple UI Animations in DaVinci Resolve (Full Guide)* (`https://youtu.be/G6lVr813lQg`)
 
 ---
 
@@ -72,3 +73,18 @@ For clean, Apple-style SaaS scenes:
 3. **4x Figma UI Exports:** Export UI cards/screens from Figma at **4x PNG** so 2D/3D camera zooms stay razor-sharp.
 4. **Crisp SF Pro Text:** Use **SF Pro**, crank `Text+` Size up to fill the frame for clean rasterization, then scale down with a `Transform` node.
 5. **Continuous 2D Camera Motion:** Add `Transform` nodes *after* the foreground `Merge` for camera moves—never leave a scene static. Pair an **In** move (`Ease Out` spline) with an **Out** move (`Ease In` spline) or `AnimCurves`.
+
+
+---
+
+## 6. Shape Morphing & Apple Liquid Glass (Adam Blue)
+
+### A. Elastic Shape Morphing (`sRectangle` + `sRender` + `sTransform`)
+1. Connect `sRectangle` → `sTransform` → `sRender`.
+2. Link `Height` and `Width` with an expression for a square, then keyframe `CornerRadius` `0 → 1` (smoothed in **Spline**) to morph square → circle.
+3. On `sTransform` (`X Size` / `Y Size`), add **AnimCurves** (`Curve: Easing`, `In: Elastic`, `Out: Elastic` or `Ease Out`, `Time Scale` / `Time Offset` or `Source: Custom`) for bouncy Apple-style motion.
+
+### B. Liquid Glass UI Card (100% Free Nodes)
+1. **Refraction:** Add a `Displace` node, connect a rounded `Rectangle` mask to its **green** input, set `Offset = -0.5`, `Refraction Strength = -0.5`, `Spread = 3`, and adjust `Light Power` / `Angle`.
+2. **Masking:** Mask `Displace` with the same `Rectangle` and enable **Multiply by Mask** in Settings.
+3. **Depth & Edge Highlights:** Append `DropShadow` (`Drop Distance = 0`, soft `Blur`, low `Shadow Strength`). Run the `Rectangle` through `Filter` (**Sobel**) and `Merge` it for crisp glass edge highlights, plus `BrightnessContrast` (`Gain = 0.8`, `Apply Mask Inverted`) and subtle `Blur`.
