@@ -1,0 +1,111 @@
+{
+	Tools = ordered() {
+		RotatingGradientBG = GroupOperator {
+			CtrlWZoom = false,
+			NameSet = true,
+			Inputs = ordered() {
+				Input1 = InstanceInput {
+					SourceOp = "GradientBG",
+					Source = "TopLeftRed",
+					Name = "Top Left Color",
+					ControlGroup = 1,
+					Default = 0.04,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "GradientBG",
+					Source = "TopLeftGreen",
+					ControlGroup = 1,
+					Default = 0.06,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "GradientBG",
+					Source = "TopLeftBlue",
+					ControlGroup = 1,
+					Default = 0.14,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "GradientBlur",
+					Source = "XBlurSize",
+					Name = "Blur Size",
+					Default = 35,
+				}
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "GradientBlur",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				GradientBG = Background {
+					NameSet = true,
+					Inputs = {
+						Width = Input { Value = 1920, },
+						Height = Input { Value = 1080, },
+						Type = Input { Value = FuID { "FourCorner" }, },
+						TopLeftRed = Input { Value = 0.04, },
+						TopLeftGreen = Input { Value = 0.06, },
+						TopLeftBlue = Input { Value = 0.14, },
+						TopRightRed = Input { Value = 0.08, },
+						TopRightGreen = Input { Value = 0.22, },
+						TopRightBlue = Input { Value = 0.55, },
+						BottomLeftRed = Input { Value = 0.02, },
+						BottomLeftGreen = Input { Value = 0.03, },
+						BottomLeftBlue = Input { Value = 0.08, },
+						BottomRightRed = Input { Value = 0.04, },
+						BottomRightGreen = Input { Value = 0.06, },
+						BottomRightBlue = Input { Value = 0.14, },
+					},
+					ViewInfo = OperatorInfo { Pos = { -165, 16.5 } },
+				},
+				GradientTransform = Transform {
+					NameSet = true,
+					Inputs = {
+						Size = Input { Value = 1.25, },
+						Angle = Input {
+							SourceOp = "GradientAngleAnim",
+							Source = "Value",
+						},
+						Edges = Input { Value = 1, },
+						Input = Input {
+							SourceOp = "GradientBG",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 0, 16.5 } },
+				},
+				GradientAngleAnim = LUTLookup {
+					CtrlWZoom = false,
+					Inputs = {
+						Curve = Input { Value = FuID { "Linear" }, },
+						Lookup = Input {
+							SourceOp = "GradientAngleAnimLookup",
+							Source = "Value",
+						},
+					},
+				},
+				GradientAngleAnimLookup = LUTBezier {
+					KeyColorSplines = {
+						[0] = {
+							[0] = { 0, RH = { 0.33, 26.6 }, Flags = { Linear = true } },
+							[1] = { 80, LH = { 0.66, 53.3 }, Flags = { Linear = true } }
+						}
+					},
+				},
+				GradientBlur = Blur {
+					NameSet = true,
+					Inputs = {
+						Filter = Input { Value = FuID { "Fast Gaussian" }, },
+						XBlurSize = Input { Value = 35, },
+						Input = Input {
+							SourceOp = "GradientTransform",
+							Source = "Output",
+						},
+					},
+					ViewInfo = OperatorInfo { Pos = { 165, 16.5 } },
+				}
+			},
+		}
+	}
+}

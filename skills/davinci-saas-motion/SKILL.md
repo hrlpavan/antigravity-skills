@@ -1,0 +1,60 @@
+---
+name: davinci-saas-motion
+description: Create silky-smooth SaaS product launch animations and ads in the FREE version of DaVinci Resolve using both the Edit Page and Fusion Page, with programmatic FCP7 XML timeline generation, Fusion Lua (.setting/.comp) macros, and Python automation. Based on Victor Grubbe's step-by-step SaaS animation workflow (https://youtu.be/CgNrlJ3gQsM).
+---
+
+# DaVinci Resolve SaaS Motion & Ad Skill (Free Version)
+
+Build minimal, Apple-style SaaS product launch videos and ads in the **free version of DaVinci Resolve** using the **Edit Page** + **Fusion Page**, backed by **FCP7 XML** timelines, **Fusion Lua** (`.setting` / `.comp`) macros, and **Python** scaffolding.
+
+> **Reference Workflow:** Victor Grubbe — *How to Create SaaS Animations in DaVinci Resolve Step by Step* (`https://youtu.be/CgNrlJ3gQsM`).
+
+---
+
+## 1. Core Principles (Free Version Compatible)
+
+1. **60 FPS Timeline:** Always set Project Settings → Master Settings → Timeline Frame Rate to **60 fps** (1920×1080 or 3840×2160). Motion design at 60 fps is noticeably smoother than 24/30 fps.
+2. **Voice-Over First (Edit Page):** Drop the voice-over (VO) on `A1` first. Use the waveform gaps to pace and trim **Fusion Composition** clips on `V1`.
+3. **100% Free-Version Nodes Only:** Avoid Studio-only OFX (e.g., Magic Mask, Depth Map, Film Look Creator). Use native Fusion nodes: `Background`, `Transform`, `Blur`, `Text+` (`Follower`), `Rectangle` (corner radius), `DropShadow` / `Shadow`, `Merge`, `ImagePlane3D`, `Camera3D`, `Merge3D`, `Renderer3D`, and `AnimCurves`.
+4. **Silky Spline Easing:** Never leave linear keyframes. Open **Spline** (`F9` or Spline panel), select all keyframes, press `S` (Smooth), and pull handles for fast-out / slow-in (`Ease Out` / `S-Curve`). Enable **Motion Blur** (`Settings` tab → `Motion Blur`, Quality 4–6, Shutter Angle 180°).
+
+---
+
+## 2. Six-Scene SaaS Ad Architecture
+
+| Scene | Purpose | Key Fusion Nodes (Free) | Edit Page Role |
+|---|---|---|---|
+| **1. Hook & Hero Text** | Rotating gradient + Apple-style word-by-word text + hero icon fly-in | `Background` (4-Corner) → `Transform` (`AnimCurves` Angle 0→80°, Edges: Duplicate) → `Blur`; `Text+` (`Follower` Y-offset + Opacity); `Transform` (icon) | VO `A1` + Fusion Comp `V1` |
+| **2. Problem / UI Card** | Clean rounded UI card reveal with subtle shadow | `Background` + `Rectangle` (Corner Radius) → `DropShadow`; `Transform` (Scale + Y-slide) | Trim to VO beat 2 |
+| **3. Feature Showcase (3D)** | Angled UI mockups with subtle 3D camera drift | `ImagePlane3D` → `Merge3D` ← `Camera3D` → `Renderer3D` (OpenGL) | Adjustment Clip zoom/pan |
+| **4. Workflow / Icons** | Sequential icon/badge pops | `sRectangle` / `sRender` or `Merge` chain with staggered `AnimCurves` | SFX risers & pops on `A2` |
+| **5. Social Proof / Metrics** | Animated counter / highlight bar | `Text+` (Expression or Keyframed) + `Background` highlight | Beat-synced cut |
+| **6. CTA & Logo Lockup** | Brand logo + URL + clean fade/zoom out | `Transform` + `SoftGlow` + `Background` | Music tail + final whoosh |
+
+---
+
+## 3. Programmatic Support (XML, Lua, Python)
+
+### A. FCP7 XML Timeline (`generate_saas_timeline.py`)
+Use `scripts/generate_saas_timeline.py` to generate a ready-to-import **60 fps FCP7 XML** (`.xml`) for DaVinci Resolve's Edit Page:
+- Creates a 1920×1080 @ 60 fps sequence.
+- Places 6 timed scene placeholders / Fusion Composition markers on `V1` and Adjustment Clip transition markers on `V2`.
+- Import in DaVinci Resolve via **File → Import → Timeline...**
+
+```bash
+python3 scripts/generate_saas_timeline.py --output saas_ad_60fps.xml --duration 30
+```
+
+### B. Fusion Lua Macros (`.setting`)
+Fusion compositions and macros are plain **Lua tables** (`.setting` or `.comp`).
+- `templates/RotatingGradientBG.setting`: Drop directly into the **Fusion Page** node graph (or copy to `~/Library/Application Support/Blackmagic Design/DaVinci Resolve/Fusion/Macros/` on macOS) to get the exact 4-corner rotating, blurred SaaS gradient background.
+
+---
+
+## 4. Step-by-Step Execution Checklist (For Future Ad Recreation)
+
+1. **Script & VO:** Lock the 20–45s SaaS ad script and generate/import VO (`A1`).
+2. **Generate XML:** Run `scripts/generate_saas_timeline.py` to build the 60 fps Edit Page skeleton, then import into Resolve.
+3. **Build Fusion Scenes:** Convert each `V1` placeholder into a **Fusion Clip / Fusion Composition**, drop `RotatingGradientBG.setting` as the base, and animate `Text+` (`Follower`), UI cards (`Rectangle` + `DropShadow`), and 3D mockups (`ImagePlane3D` + `Camera3D` + `Renderer3D`).
+4. **Transitions & Polish:** Add Edit Page Adjustment Clips for seamless match-cuts/zooms, enable Fusion Motion Blur, and layer subtle whooshes/clicks on `A2`.
+5. **Deliver:** Render in **H.264 / H.265** (MP4, 60 fps, Best quality).
