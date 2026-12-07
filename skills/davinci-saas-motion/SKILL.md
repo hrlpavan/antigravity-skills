@@ -12,6 +12,7 @@ Build minimal, Apple-style SaaS product launch videos and ads in the **free vers
 > - Hope DR — *Apple Style SaaS Animation BASICS for DaVinci Resolve* (`https://youtu.be/QZKotosPM1U`)
 > - Adam Blue — *Create VIRAL Apple UI Animations in DaVinci Resolve (Full Guide)* (`https://youtu.be/G6lVr813lQg`)
 > - Joseph | Video Editing — *How to Edit Viral SaaS Animations in 2026* (`https://youtu.be/zWbLfFA9l8s`)
+> - Ritu Solanki — *How To Create Apple's Liquid Glass in DaVinci Resolve* (`https://youtu.be/gkAA7DxpG1s`) — 4-stage beginner pipeline: Frame BG Design → BG Text Animation → Glass Effect → Finalizing
 
 ---
 
