@@ -16,6 +16,7 @@ Build minimal, Apple-style SaaS product launch videos and ads in the **free vers
 > - Casey Faris — *Fusion Explained in PLAIN LANGUAGE - DaVinci Resolve Tutorial for Beginners* (`https://youtu.be/nWv9Wn9KAvY`) — Core node-graph mental model (Background/Foreground Merge inputs, Masks, MediaOut)
 > - Kevin Stratvert (Tim Seneker) — *DaVinci Resolve Fusion Tutorial – Learn Motion Graphics & VFX* (`https://youtu.be/gaFT_Kj2yeQ`) — 4 node types (Generator, Merge, Mask, Effect), Spline editor, and reusable `.setting` macro templates
 > - Zane Hoyer — *Full Motion Graphics Course | DaVinci Resolve* (`https://youtu.be/6D2rR-28so4`) — 3-lesson client-grade SaaS & explainer Fusion course
+> - EliableFX — *How to edit viral saas style animation in daVinci resolve* (`https://youtu.be/31q89vEtvA0`) — 71-minute end-to-end viral SaaS Fusion workflow
 
 ---
 
