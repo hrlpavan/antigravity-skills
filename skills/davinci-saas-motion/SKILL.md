@@ -127,3 +127,21 @@ Mapped from the 55-video Dope Motions playlist (`PLpWEtUjzDQ2OkbMfAj-pGzSr92VDX_
 | **3D Stylized & Glossy Intros** (`QkSvSznj6fE`, `Y3dOelMLXxU`) | 3D Extrude / Light Sweep | `Text+` (`Extrude` in Shading or `Text3D` in Free!) + `Light` / `SoftGlow` + `Renderer3D` |
 | **Dynamic Strokes & Liquid** (`YNhR0E0kERg`, `pbfDlVtW-aQ`) | Trim Paths + Turbulent Displace | `Polygon` / `sRectangle` (`Length` / `Position` keyframed) + `FastNoise` → `Displace` |
 | **Glowing Light Bar & Path Reveals** (`qxqdMaNfUMc`, Sheikh Sohel) | Sliding Light Bar + Track Matte + Path Glow | `Text+` masked by animated `Rectangle` (soft edge) + glowing `Background` bar (`SoftGlow`) or `Polygon` (`Write On` + `SoftGlow`) |
+
+
+---
+
+## 9. Advanced Visual FX & Apple Event Matrix (181-Video Library → Resolve Free)
+
+Mapped from the 181-video advanced motion design playlist (`PL607g1TS2lWmbo6l61ELifyWc7dkMJzV_`) into **100% Free DaVinci Resolve Fusion** nodes:
+
+| Effect / Playlist Category | After Effects Technique | DaVinci Resolve Free Fusion Equivalent |
+|---|---|---|
+| **Apple TV / Event 2025 Gradient & Spheres** (`LKPC2YllP4U`, `3eXTL1UWQaw`, `9aPPmKEuNw4`) | 4-Color Gradient + CC Sphere + Glow | `Background` (`FourCorner`) + `Shape3D` (`Sphere`) + `Camera3D` + `SoftGlow` |
+| **Refracted / Sliced Glass** (`qlBge5nEMrI`, `4dbV54OiDVs`, `JUMn0TzTG1E`) | Glass / Displacement Map + Chromatic | `Displace` (`Refraction`) + `Rectangle` strip masks + 3× `ChannelBooleans` RGB shift |
+| **Liquid Chrome & Metallic** (`hYNqyV2UjPM`, `9TTxjXDNOK4`, `Zy0vvceEe2s`) | CC Blobbylize + CC Glass + Curves | `CreateBumpMap` → `BumpMap` + `ColorCurves` (S-curve specular) + `SoftGlow` |
+| **3D Cylinder Text & Orbit** (`8UMxRxK5Syo`, `_O4Tsn2Tq54`, `guZUky4u78g`) | CC Cylinder + 3D Camera | `Shape3D` (`Cylinder`) with `Text+` as material + `Camera3D` + `Renderer3D` |
+| **Gooey Melt & Liquid Blobs** (`Shkej5W-Msg`, `xhTKjndbsaI`, `eTNxu40Gu1Y`) | Blur + Simple Choker / Threshold | `Blur` → `Bitmap` / `BrightnessContrast` (crushed Alpha contrast = metaball threshold) |
+| **Slit-Scan & Kinetic Warp** (`c13_lUSzX2I`, `IvTXbHLtod4`, `9osi6TZlWZM`) | Time Displacement / Wave Warp | `GridWarp` / `CoordinateSpace` + `TimeSpeed` / `Trails` |
+| **Halftone, CRT, ASCII & Heatmap** (`xiG7NrXNML0`, `5bigWiWCDRw`, `UZOj77wja_g`) | Ball Action / Colorama / Mosaic | `MosaicBlur` / `ErodeDilate` (`Circle`) + `ScanLines` + `ColorCorrector` / gradient LUT |
+| **Outline Vegas Glow & Scribble** (`jmAcISprIec`, `kgtlZUpfB0w`) | Vegas / Scribble | `Filter` (`Sobel`) + `SoftGlow` or `Polygon` (`Write On` + `SoftGlow`) |
