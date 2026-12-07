@@ -11,6 +11,7 @@ Build minimal, Apple-style SaaS product launch videos and ads in the **free vers
 > - Victor Grubbe — *How to Create SaaS Animations in DaVinci Resolve Step by Step* (`https://youtu.be/CgNrlJ3gQsM`)
 > - Hope DR — *Apple Style SaaS Animation BASICS for DaVinci Resolve* (`https://youtu.be/QZKotosPM1U`)
 > - Adam Blue — *Create VIRAL Apple UI Animations in DaVinci Resolve (Full Guide)* (`https://youtu.be/G6lVr813lQg`)
+> - Joseph | Video Editing — *How to Edit Viral SaaS Animations in 2026* (`https://youtu.be/zWbLfFA9l8s`)
 
 ---
 
@@ -88,3 +89,17 @@ For clean, Apple-style SaaS scenes:
 1. **Refraction:** Add a `Displace` node, connect a rounded `Rectangle` mask to its **green** input, set `Offset = -0.5`, `Refraction Strength = -0.5`, `Spread = 3`, and adjust `Light Power` / `Angle`.
 2. **Masking:** Mask `Displace` with the same `Rectangle` and enable **Multiply by Mask** in Settings.
 3. **Depth & Edge Highlights:** Append `DropShadow` (`Drop Distance = 0`, soft `Blur`, low `Shadow Strength`). Run the `Rectangle` through `Filter` (**Sobel**) and `Merge` it for crisp glass edge highlights, plus `BrightnessContrast` (`Gain = 0.8`, `Apply Mask Inverted`) and subtle `Blur`.
+
+
+---
+
+## 7. Organic Mesh Gradient & Viral Trailer Pacing (Joseph 2026)
+
+1. **Organic Aura / Mesh Background (Free Fusion Nodes):**
+   - Base `Background` (subtle light gray gradient).
+   - Layer 3 `Polygon` / `BSpline` shapes in light, medium, and dark brand tones → `Merge` → heavy `Blur` (150–350) at ~0.5 Blend.
+   - Mirror a duplicate (`Transform` with `Flip Horiz`), shift hue with `ColorCorrector` (~0.3 Blend), and add subtle `FastNoise` → `Displace` for living motion.
+2. **Viral 3-Beat Trailer Flow:**
+   - **Beat 1:** Minimal text pop-up + centered icon + smooth shape wipe transition.
+   - **Beat 2:** Dual-side Glass UI cards popping in from left/right.
+   - **Beat 3:** High-end 3D interactive showcase (`ImagePlane3D` + `Camera3D` + `Renderer3D`).
