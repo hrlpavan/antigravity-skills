@@ -46,3 +46,14 @@ End-to-end engineering and creative mastery of **Blackmagic DaVinci Resolve 21**
 - **FCP7 XML, OTIO & Timeline Conforming:** [references/fcp7_xml_and_conforming.md](references/fcp7_xml_and_conforming.md)
 - **Fairlight Sound Design & Color Node Pipeline:** [references/fairlight_and_color_mastery.md](references/fairlight_and_color_mastery.md)
 - **Programmatic Generator:** [scripts/resolve_lua_comp_builder.py](scripts/resolve_lua_comp_builder.py) — Generates valid Resolve 21 `.comp` compositions and FCP7 XML timelines.
+
+---
+
+## 4. Resolve 21.1+ Free Live Automation Pipeline (Lua + XML + `.comp` + `osascript`)
+
+On **DaVinci Resolve 21.1+ Free**, external Python scripting and `.py` files in `Workspace → Scripts` are gated to Studio, while **`.lua` scripts**, **FCP7 XML**, **Fusion `.comp`/`.setting`**, and **`osascript`** remain fully supported:
+
+1. **Native Lua Scripts (`Workspace → Scripts`):** Place `.lua` scripts in `~/Library/Application Support/Blackmagic Design/DaVinci Resolve/Fusion/Scripts/Utility/` (e.g., `Antigravity_Auto_Builder.lua`) to access `resolve:GetProjectManager()`, `project:GetMediaPool()`, and `mediaPool:ImportMedia(...)` natively inside Resolve Free.
+2. **Deterministic Timeline Creation:** Import a valid `xmeml v4` FCP7 XML (`File → Import → Timeline…`) so clips are placed on `V1` before importing Fusion compositions.
+3. **Fusion Composition Injection:** Switch to `Workspace → Switch to Page → Fusion` and run `File → Import → Fusion Composition…` (`osascript`) with `UseFrameFormatSettings = 1` and `Open Sans` fonts.
+4. **Asset Format Guard:** Always convert WebP downloads to **8-bit RGBA PNG** or **baseline JPEG** before importing into Resolve (Resolve does not decode WebP).
