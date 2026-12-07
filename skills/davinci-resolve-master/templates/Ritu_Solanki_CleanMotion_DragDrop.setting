@@ -1,0 +1,134 @@
+{
+	Tools = ordered() {
+		BG_CreamPaper = Background {
+			NameSet = true,
+			Inputs = {
+				UseFrameFormatSettings = Input { Value = 1, },
+				TopLeftRed = Input { Value = 0.961, },
+				TopLeftGreen = Input { Value = 0.937, },
+				TopLeftBlue = Input { Value = 0.902, },
+				TopLeftAlpha = Input { Value = 1, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -330, 115.5 } },
+		},
+		Ring_Ellipse = EllipseMask {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.006, },
+				Width = Input { SourceOp = "Ring_Size", Source = "Value", },
+				Height = Input { SourceOp = "Ring_Size", Source = "Value", },
+				Center = Input { Value = { 0.5, 0.5 }, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -165, -148.5 } },
+		},
+		Ring_Size = BezierSpline {
+			SplineColor = { Red = 0, Green = 255, Blue = 255 },
+			KeyFrames = {
+				[0] = { 0.15, RH = { 18, 0.72 }, Flags = { Linear = false } },
+				[55] = { 0.78, LH = { 30, 0.78 }, Flags = { Linear = false } }
+			}
+		},
+		Ring_Color = Background {
+			NameSet = true,
+			Inputs = {
+				UseFrameFormatSettings = Input { Value = 1, },
+				TopLeftRed = Input { Value = 0.08, },
+				TopLeftGreen = Input { Value = 0.09, },
+				TopLeftBlue = Input { Value = 0.11, },
+				EffectMask = Input { SourceOp = "Ring_Ellipse", Source = "Mask", },
+			},
+			ViewInfo = OperatorInfo { Pos = { -165, -49.5 } },
+		},
+		Merge_Ring = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input { SourceOp = "BG_CreamPaper", Source = "Output", },
+				Foreground = Input { SourceOp = "Ring_Color", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { -165, 115.5 } },
+		},
+		RedBar_Mask = RectangleMask {
+			NameSet = true,
+			Inputs = {
+				Width = Input { SourceOp = "RedBar_W", Source = "Value", },
+				Height = Input { Value = 0.09, },
+				Center = Input { Value = { 0.5, 0.44 }, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 0, -148.5 } },
+		},
+		RedBar_W = BezierSpline {
+			SplineColor = { Red = 255, Green = 0, Blue = 128 },
+			KeyFrames = {
+				[20] = { 0.0, RH = { 38, 0.78 }, Flags = { Linear = false } },
+				[65] = { 0.85, LH = { 45, 0.85 }, Flags = { Linear = false } }
+			}
+		},
+		RedBar_Color = Background {
+			NameSet = true,
+			Inputs = {
+				UseFrameFormatSettings = Input { Value = 1, },
+				TopLeftRed = Input { Value = 0.851, },
+				TopLeftGreen = Input { Value = 0.016, },
+				TopLeftBlue = Input { Value = 0.161, },
+				EffectMask = Input { SourceOp = "RedBar_Mask", Source = "Mask", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 0, -49.5 } },
+		},
+		Merge_RedBar = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input { SourceOp = "Merge_Ring", Source = "Output", },
+				Foreground = Input { SourceOp = "RedBar_Color", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 0, 115.5 } },
+		},
+		Title_Main = TextPlus {
+			NameSet = true,
+			Inputs = {
+				UseFrameFormatSettings = Input { Value = 1, },
+				StyledText = Input { Value = "THE BIGGEST\nTRUTH", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.085, },
+				Center = Input { Value = { 0.38, 0.56 }, },
+				Red1 = Input { Value = 0.05, },
+				Green1 = Input { Value = 0.25, },
+				Blue1 = Input { Value = 0.42, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, -49.5 } },
+		},
+		Merge_Title = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input { SourceOp = "Merge_RedBar", Source = "Output", },
+				Foreground = Input { SourceOp = "Title_Main", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 115.5 } },
+		},
+		Drop_Asset_Here = Transform {
+			NameSet = true,
+			Inputs = {
+				Center = Input { Value = { 0.65, 0.48 }, },
+				Size = Input { SourceOp = "Asset_Scale", Source = "Value", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 330, -49.5 } },
+		},
+		Asset_Scale = BezierSpline {
+			SplineColor = { Red = 0, Green = 255, Blue = 0 },
+			KeyFrames = {
+				[15] = { 0.72, RH = { 35, 1.02 }, Flags = { Linear = false } },
+				[70] = { 1.0, LH = { 50, 1.0 }, Flags = { Linear = false } }
+			}
+		},
+		Merge_Asset = Merge {
+			NameSet = true,
+			Inputs = {
+				ApplyMode = Input { Value = FuID { "Multiply" }, },
+				Background = Input { SourceOp = "Merge_Title", Source = "Output", },
+				Foreground = Input { SourceOp = "Drop_Asset_Here", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 330, 115.5 } },
+		},
+	},
+}

@@ -1,0 +1,196 @@
+Composition {
+	CurrentTime = 45,
+	RenderRange = { 0, 150 },
+	GlobalRange = { 0, 150 },
+	CurrentID = 24,
+	HiQ = true,
+	AutoRenderRange = true,
+	Tools = {
+		BG_WhitePaper = Background {
+			NameSet = true,
+			Inputs = {
+				UseFrameFormatSettings = Input { Value = 1, },
+				TopLeftRed = Input { Value = 0.965, },
+				TopLeftGreen = Input { Value = 0.969, },
+				TopLeftBlue = Input { Value = 0.976, },
+				TopLeftAlpha = Input { Value = 1, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -440, 115.5 } },
+		},
+		Arc_Ellipse = EllipseMask {
+			NameSet = true,
+			Inputs = {
+				Solid = Input { Value = 0, },
+				BorderWidth = Input { Value = 0.004, },
+				Width = Input { Value = 0.42, },
+				Height = Input { Value = 0.42, },
+				Center = Input { Value = { 0.16, 0.50 }, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -275, -115.5 } },
+		},
+		Arc_Line = Background {
+			NameSet = true,
+			Inputs = {
+				UseFrameFormatSettings = Input { Value = 1, },
+				TopLeftRed = Input { Value = 0.15, },
+				TopLeftGreen = Input { Value = 0.18, },
+				TopLeftBlue = Input { Value = 0.22, },
+				EffectMask = Input { SourceOp = "Arc_Ellipse", Source = "Mask", },
+			},
+			ViewInfo = OperatorInfo { Pos = { -275, -33 } },
+		},
+		Merge_Arc = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input { SourceOp = "BG_WhitePaper", Source = "Output", },
+				Foreground = Input { SourceOp = "Arc_Line", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { -275, 115.5 } },
+		},
+		BlueBar_Mask = RectangleMask {
+			NameSet = true,
+			Inputs = {
+				Width = Input { SourceOp = "Bar_W", Source = "Value", },
+				Height = Input { Value = 0.075, },
+				CornerRadius = Input { Value = 0.5, },
+				Center = Input { Value = { 0.34, 0.28 }, },
+			},
+			ViewInfo = OperatorInfo { Pos = { -110, -115.5 } },
+		},
+		Bar_W = BezierSpline {
+			SplineColor = { Red = 0, Green = 160, Blue = 255 },
+			KeyFrames = {
+				[10] = { 0.0, RH = { 28, 0.31 }, Flags = { Linear = false } },
+				[55] = { 0.34, LH = { 38, 0.34 }, Flags = { Linear = false } }
+			}
+		},
+		BlueBar_Color = Background {
+			NameSet = true,
+			Inputs = {
+				UseFrameFormatSettings = Input { Value = 1, },
+				TopLeftRed = Input { Value = 0.04, },
+				TopLeftGreen = Input { Value = 0.52, },
+				TopLeftBlue = Input { Value = 0.85, },
+				EffectMask = Input { SourceOp = "BlueBar_Mask", Source = "Mask", },
+			},
+			ViewInfo = OperatorInfo { Pos = { -110, -33 } },
+		},
+		Merge_BlueBar = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input { SourceOp = "Merge_Arc", Source = "Output", },
+				Foreground = Input { SourceOp = "BlueBar_Color", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { -110, 115.5 } },
+		},
+		Txt_ThereIs = TextPlus {
+			NameSet = true,
+			Inputs = {
+				UseFrameFormatSettings = Input { Value = 1, },
+				StyledText = Input { Value = "THERE IS", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "Bold", },
+				Size = Input { Value = 0.052, },
+				Center = Input { Value = { 0.50, 0.72 }, },
+				Red1 = Input { Value = 0.35, },
+				Green1 = Input { Value = 0.42, },
+				Blue1 = Input { Value = 0.52, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, -115.5 } },
+		},
+		Txt_NO = TextPlus {
+			NameSet = true,
+			Inputs = {
+				UseFrameFormatSettings = Input { Value = 1, },
+				StyledText = Input { Value = "NO", },
+				Font = Input { Value = "Open Sans", },
+				Style = Input { Value = "ExtraBold", },
+				Size = Input { SourceOp = "NO_Size", Source = "Value", },
+				Center = Input { Value = { 0.50, 0.62 }, },
+				Red1 = Input { Value = 0.95, },
+				Green1 = Input { Value = 0.25, },
+				Blue1 = Input { Value = 0.38, },
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, -115.5 } },
+		},
+		NO_Size = BezierSpline {
+			SplineColor = { Red = 255, Green = 64, Blue = 96 },
+			KeyFrames = {
+				[0] = { 0.02, RH = { 15, 0.105 }, Flags = { Linear = false } },
+				[40] = { 0.11, LH = { 25, 0.11 }, Flags = { Linear = false } }
+			}
+		},
+		Merge_Txt1 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input { SourceOp = "Merge_BlueBar", Source = "Output", },
+				Foreground = Input { SourceOp = "Txt_ThereIs", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 115.5 } },
+		},
+		Merge_Txt2 = Merge {
+			NameSet = true,
+			Inputs = {
+				Background = Input { SourceOp = "Merge_Txt1", Source = "Output", },
+				Foreground = Input { SourceOp = "Txt_NO", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 115.5 } },
+		},
+		SandClock_PNG = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "/Users/pavankumars/Ritu_Solanki_Edit/assets/sand_clock_png.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 0,
+					Loop = 1,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 0
+				}
+			},
+			NameSet = true,
+			ViewInfo = OperatorInfo { Pos = { 330, -115.5 } },
+		},
+		SandClock_Anim = Transform {
+			NameSet = true,
+			Inputs = {
+				Center = Input { Value = { 0.50, 0.50 }, },
+				Size = Input { Value = 0.65, },
+				Angle = Input { SourceOp = "Clock_Angle", Source = "Value", },
+				Input = Input { SourceOp = "SandClock_PNG", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 330, -33 } },
+		},
+		Clock_Angle = BezierSpline {
+			SplineColor = { Red = 0, Green = 255, Blue = 0 },
+			KeyFrames = {
+				[0] = { -22.0, RH = { 25, 10.0 }, Flags = { Linear = false } },
+				[70] = { 14.0, LH = { 45, 14.0 }, Flags = { Linear = false } }
+			}
+		},
+		Merge_SandClock = Merge {
+			NameSet = true,
+			Inputs = {
+				ApplyMode = Input { Value = FuID { "Multiply" }, },
+				Background = Input { SourceOp = "Merge_Txt2", Source = "Output", },
+				Foreground = Input { SourceOp = "SandClock_Anim", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 330, 115.5 } },
+		},
+		MediaOut1 = MediaOut {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input { SourceOp = "Merge_SandClock", Source = "Output", },
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, 115.5 } },
+		},
+	},
+}
