@@ -54,6 +54,7 @@ cd antigravity-skills
 Audio engineering, mixing, and programmatic timeline assembly for Apple GarageBand:
 - `garageband-audio-engineering` (`/garageband-audio-engineering`) — Session setup, gain staging, EQ, compression, sends, automation, and bounce/export workflow.
 - `garageband-backend-engineer` (`/garageband-backend-engineer`) — Automate GarageBand timelines via Python, SMF1 multitrack MIDI, XML Plists, and Core Audio assets.
+- `dj-production-pipeline` (`/dj-production-pipeline`) — DJ track curation, Demucs/Librosa/Basic-Pitch stem & MIDI extraction, and automated GarageBand `.wav`/`.mid`/stems export.
 
 ### Music, Love & Psychology ([`music-love-and-psychology/`](./music-love-and-psychology/README.md))
 Emotional songwriting, neuroscience of love/attachment, and psychological arrangement blueprints:
