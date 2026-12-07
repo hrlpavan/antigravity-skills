@@ -126,3 +126,4 @@ Mapped from the 55-video Dope Motions playlist (`PLpWEtUjzDQ2OkbMfAj-pGzSr92VDX_
 | **Smooth Trails / Echo** (`V3VWS7M6D5o`) | Echo Effect | `Trails` node (`Gain`, `Rotate`, `Blur`) — built-in to Fusion Free! |
 | **3D Stylized & Glossy Intros** (`QkSvSznj6fE`, `Y3dOelMLXxU`) | 3D Extrude / Light Sweep | `Text+` (`Extrude` in Shading or `Text3D` in Free!) + `Light` / `SoftGlow` + `Renderer3D` |
 | **Dynamic Strokes & Liquid** (`YNhR0E0kERg`, `pbfDlVtW-aQ`) | Trim Paths + Turbulent Displace | `Polygon` / `sRectangle` (`Length` / `Position` keyframed) + `FastNoise` → `Displace` |
+| **Glowing Light Bar & Path Reveals** (`qxqdMaNfUMc`, Sheikh Sohel) | Sliding Light Bar + Track Matte + Path Glow | `Text+` masked by animated `Rectangle` (soft edge) + glowing `Background` bar (`SoftGlow`) or `Polygon` (`Write On` + `SoftGlow`) |
