@@ -108,3 +108,21 @@ For clean, Apple-style SaaS scenes:
    - **Beat 1:** Minimal text pop-up + centered icon + smooth shape wipe transition.
    - **Beat 2:** Dual-side Glass UI cards popping in from left/right.
    - **Beat 3:** High-end 3D interactive showcase (`ImagePlane3D` + `Camera3D` + `Renderer3D`).
+
+
+---
+
+## 8. Dope Motions 55-Video Typography & Motion Matrix (AE → Resolve Free)
+
+Mapped from the 55-video Dope Motions playlist (`PLpWEtUjzDQ2OkbMfAj-pGzSr92VDX__B0`) into **100% Free DaVinci Resolve Fusion** nodes:
+
+| Style / Playlist Theme | After Effects Concept | DaVinci Resolve Free Fusion Equivalent |
+|---|---|---|
+| **SaaS & Minimal Text Reveals** (`8pPk9c7eSM4`, `ChIeCToetR8`, `D8aQpU9lv08`) | Position/Opacity Text Animator + Ramp | `Text+` + `Follower` (Character/Word delay) + `AnimCurves` (`Ease Out`) + `DirectionalBlur` |
+| **Modern Gradient Typography** (`83p4DtMIA90`) | 4-Color Gradient + Fill | `Text+` (`Shading` → `Type: Gradient`) or `Background` (`FourCorner`) masked by `Text+` |
+| **Bouncy / Elastic Text** (`i-3qIn8Xu1Y`, `WaKQkAZAMe4`, `LRazU7uNgD0`) | Overshoot / Bounce Expressions | `Transform` + `AnimCurves` (`Curve: Easing`, `In/Out: Elastic` or `Bounce`) |
+| **Stretch & Rolling Typography** (`zjnMf6tpbQg`, `rPXhNDv714E`) | Scale X/Y + Motion Tile Offset | `Transform` (`Uncheck Use Size and Aspect`, animate `X Size`/`Y Size`) + `Transform` (`Edges: Wrap`) |
+| **RGB Split & Glitch Titles** (`TiE1EjTkAWU`, `If7cTWXWB7I`, `7GKO_OeoEZs`) | Shift Channels + Displacement Map | 3× `ChannelBooleans` (isolate R/G/B) + `Transform` offset + `Displace` driven by `FastNoise` |
+| **Smooth Trails / Echo** (`V3VWS7M6D5o`) | Echo Effect | `Trails` node (`Gain`, `Rotate`, `Blur`) — built-in to Fusion Free! |
+| **3D Stylized & Glossy Intros** (`QkSvSznj6fE`, `Y3dOelMLXxU`) | 3D Extrude / Light Sweep | `Text+` (`Extrude` in Shading or `Text3D` in Free!) + `Light` / `SoftGlow` + `Renderer3D` |
+| **Dynamic Strokes & Liquid** (`YNhR0E0kERg`, `pbfDlVtW-aQ`) | Trim Paths + Turbulent Displace | `Polygon` / `sRectangle` (`Length` / `Position` keyframed) + `FastNoise` → `Displace` |
