@@ -14,6 +14,7 @@ Build minimal, Apple-style SaaS product launch videos and ads in the **free vers
 > - Joseph | Video Editing — *How to Edit Viral SaaS Animations in 2026* (`https://youtu.be/zWbLfFA9l8s`)
 > - Ritu Solanki — *How To Create Apple's Liquid Glass in DaVinci Resolve* (`https://youtu.be/gkAA7DxpG1s`) — 4-stage beginner pipeline: Frame BG Design → BG Text Animation → Glass Effect → Finalizing
 > - Casey Faris — *Fusion Explained in PLAIN LANGUAGE - DaVinci Resolve Tutorial for Beginners* (`https://youtu.be/nWv9Wn9KAvY`) — Core node-graph mental model (Background/Foreground Merge inputs, Masks, MediaOut)
+> - Kevin Stratvert (Tim Seneker) — *DaVinci Resolve Fusion Tutorial – Learn Motion Graphics & VFX* (`https://youtu.be/gaFT_Kj2yeQ`) — 4 node types (Generator, Merge, Mask, Effect), Spline editor, and reusable `.setting` macro templates
 
 ---
 
