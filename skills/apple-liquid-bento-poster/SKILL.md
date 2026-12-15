@@ -37,9 +37,16 @@ Design and render 4K (`2160×2700`, 4:5 portrait, JPEG `quality=100`, 4:4:4 `sub
 6. **Custom Blue Abstract Backdrop**
    - Multi-wave Apple Blue / Sky Azure / Ice Mist fluid ribbons rendered in `float32`, bicubic-upsampled with `0.4`-LSB dithering to eliminate 8-bit banding. Keep the top 22% airy (`#F5F8FC`) for `#16181D` headline contrast.
 
-## Quick Usage
+## Quick Usage (Native SwiftUI + Metal Engine — Recommended on macOS)
 
-Run the bundled JSON-driven renderer:
+Compile and run `scripts/ApplePosterRenderer.swift` (Swift 6.4 + SwiftUI `MeshGradient` + CoreText SF Pro + `SF Symbols` + `ImageRenderer` at `scale = 2.0` → `2160×2700`):
+
+```bash
+swiftc -O scripts/ApplePosterRenderer.swift -o /tmp/ApplePosterRenderer
+/tmp/ApplePosterRenderer --config deck.json --out ./output_slides
+```
+
+Cross-platform Python fallback (`Pillow` + `NumPy`):
 
 ```bash
 python3 scripts/render_bento_deck.py --config deck.json --out ./output_slides
